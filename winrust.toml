@@ -1,0 +1,9 @@
+name = "Bar pet"
+description = "Pixel-art pets that walk, nap and play on the bar. Pick an animal, a coat and a name."
+category = "Mods"
+version = "1.0.0"
+download = "https://github.com/merenyprkc/bar-pet/releases/download/v1.0.0/bar-pet.zip"
+sha256 = "637e5d65debf472d06049367fd03c9118e513fdb6167dda4764d2bf3208403c8"
+icon = "media/icon.png"
+screenshots = ["media/screenshot.png"]
+permissions = ["Reads the pointer position", "Starts with Windows after you choose Yes"]

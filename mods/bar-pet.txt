@@ -1,0 +1,8 @@
+# name: Bar pet
+# author: merenyprkc
+# github: https://github.com/merenyprkc
+# description: Pixel-art pets with names that walk, nap and play on the bar
+startup Bar pet = "%LOCALAPPDATA%\WinRust\bar-pet\bar-pet.exe" --start
+command Bar pet: settings = "%LOCALAPPDATA%\WinRust\bar-pet\bar-pet.exe" --settings
+command Bar pet: throw a ball = "%LOCALAPPDATA%\WinRust\bar-pet\bar-pet.exe" --ball
+command Bar pet: close = "%LOCALAPPDATA%\WinRust\bar-pet\bar-pet.exe" --close
